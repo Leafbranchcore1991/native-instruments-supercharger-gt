@@ -74,3 +74,4 @@ Sessions saved before 2.4 with the mono-sidechain option enabled load with mix a
 Native Instruments, Supercharger Gt, and related marks are trademarks of Native Instruments GmbH. This page provides release information for Windows 10 and 11 builds only. Plugin behavior can differ between host applications and audio interface drivers.
 
 <!-- m:c48389cc4e -->
+
